@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 5px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#start {
+  background-color: #2ecc71;
+  color: white;
+}
+
+#start:hover {
+  background-color: #27ae60;
+}
+
+#stop {
+  background-color: #e74c3c;
+  color: white;
+}
+
+#stop:hover {
+  background-color: #c0392b;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 8px;
+}
+
+#transcript,
+#summary,
+#metrics {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 60px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  white-space: pre-wrap;
+}
+
+#transcript {
+  border-left: 5px solid #3498db;
+}
+
+#summary {
+  border-left: 5px solid #9b59b6;
+}
+
+#metrics {
+  border-left: 5px solid #f39c12;
+  font-size: 13px;
+  color: #555;
+}
